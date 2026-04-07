@@ -1,31 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard</title>
+    <title>Dashboard - Tienda</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <h1>Explorer </h1>
-        </nav>
+    <header style="background:#1e293b; color:white; padding:20px; text-align:center">
+        <h1>Mi Tienda API</h1>
     </header>
 
-    <main>
-        <section class="search-container">
-            <input type="text" id="search-input" placeholder="Write to search...">
-            <button id="search-btn">Search</button>
-        </section>
+    <div style="text-align:center; padding: 20px;">
+        <input type="text" id="search-input" placeholder="Buscar productos..." style="width:300px;">
+        <button id="search-btn" style="width:auto; padding:10px 25px;">Buscar</button>
+    </div>
 
-        <div id="results-grid" class="grid-container">
-            </div>
-    </main>
+    <div id="results-grid" class="grid-container"></div>
 
     <script src="script.js"></script>
-    <script>
-        // Cargar algunos datos iniciales al abrir
-        window.onload = () => loadInitialData();
-    </script>
+    <script>window.onload = loadProducts;</script>
 </body>
 </html>
